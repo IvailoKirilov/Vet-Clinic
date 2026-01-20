@@ -1,4 +1,4 @@
-🐾 Vet Clinic – WinForms Application
+# 🐾 Vet Clinic – WinForms Application
 
 A Windows Forms application for managing pets in a veterinary clinic.
 The app allows creating pets, validating input, viewing pet details, assigning images, and adopting pets.
